@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="dv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Friday prayer poster</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-thaana@5.3.0/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-thaana@5.3.0/700.css">
+<link rel="stylesheet" href="https://fonts.mv/css2?family=Faruma:wght@400&family=MV+A+Waheed:wght@400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Manrope:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f6ee,#10150d);--panel:light-dark(#ffffff,#1a2215);--ink:light-dark(#18200f,#e8efe0);--mute:light-dark(#5b6650,#a3b096);--line:light-dark(#dbe3cf,#2d3a24);--acc:#3f7d22;--acc2:light-dark(#e6f1d8,#243318)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+[hidden]{display:none!important}
+.tf{font-family:"Faru","Faruma","A_Faruma","MV Faruma","Noto Sans Thaana","Amiri",sans-serif}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:10px 20px;border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:5}
+header h1{font-size:18px;margin:0;line-height:1.1}
+header small{color:var(--mute);font-size:13px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button,.btn{font:600 14px Manrope,"Noto Sans Thaana",sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+button.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+button.on{background:var(--acc2);border-color:var(--acc)}
+button:disabled{opacity:.5;cursor:not-allowed}
+button.del{color:#b42318}
+button.del.arm{background:#b42318;color:#fff;border-color:#b42318}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,label.btn:focus-within{outline:3px solid #8fc45f;outline-offset:2px}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin:0;background:var(--panel);display:grid;gap:10px;align-content:start}
+legend{font-weight:700;padding:0 6px}
+label{display:grid;gap:4px;font-size:13px;color:var(--mute)}
+input,textarea,select{font:16px/1.5 "Faru","Faruma","A_Faruma","MV Faruma","Noto Sans Thaana","Amiri",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;width:100%;min-height:44px}
+input[type=date]{font-family:Manrope,sans-serif;direction:ltr}
+textarea{min-height:110px;resize:vertical}
+.rtl{direction:rtl;text-align:right}
+.hint{font-size:12px;color:var(--mute);margin:0}
+.tog{display:flex;align-items:center;gap:6px;color:var(--ink);font-size:13px}
+.tog input{width:18px;height:18px;min-height:0}
+.note{padding:10px 12px;border-radius:10px;background:var(--acc2);font-size:14px}
+</style>
+<header>
+  <img id="hdLogo" alt="" style="width:40px;height:40px;border-radius:50%"><div style="margin-inline-end:auto"><h1>Friday prayer poster</h1><small id="who">Checking sign-in…</small></div>
+  <div class="acts">
+    <label class="tog" title="Type Thaana with English letters"><input type="checkbox" id="phon" checked> Thaana keyboard</label>
+    <button id="navA" type="button" hidden>Admin panel</button>
+    <button id="navU" type="button" hidden>User panel</button>
+    <button id="out" type="button" hidden>Log out</button>
+  </div>
+</header>
+
+<style>
+#vLogin{min-height:calc(100vh - 66px);display:grid;place-items:center;padding:24px 16px;background:#96be5b url() center/cover}
+.card{width:min(440px,100%);background:light-dark(#fff,#1a2215);border-radius:18px;padding:28px 24px;box-shadow:0 12px 40px rgba(0,0,0,.18);display:grid;gap:14px;text-align:center}
+.card h2{margin:0;font-size:28px;line-height:1.2}
+.card .dv{font-size:20px;color:var(--mute);margin:0}
+.card img{width:96px;justify-self:center}
+.big{min-height:56px;font-size:16px}
+</style>
+<section id="vLogin">
+  <div class="card">
+    <img id="lgLogo" alt="Secretariat of the Villingili Council" style="width:130px;height:130px;justify-self:center;border-radius:50%;box-shadow:0 2px 10px rgba(0,0,0,.15)">
+    <h2 class="tf rtl" style="text-align:center">ހުކުރު ނަމާދު ޕޯސްޓަރު</h2>
+    <p class="dv">Log in</p>
+    <form id="lgForm" style="display:grid;gap:10px;text-align:left">
+      <label>Email<input id="lgEmail" type="email" autocomplete="username" required style="direction:ltr"></label>
+      <label>Password<input id="lgPass" type="password" autocomplete="current-password" required style="direction:ltr"></label>
+      <button id="lgBtn" class="pri big" type="submit">Log in</button>
+    </form>
+    <div id="lgMsg" class="note" hidden></div>
+    <button id="lgForgot" type="button" style="border:0;background:none;color:var(--acc);min-height:36px">Forgot password?</button>
+    <p class="hint" id="lgHint">Accounts are created by the admin.</p>
+  </div>
+</section>
+
+<style>
+#vAdmin{padding:20px;max-width:1300px;margin:0 auto;display:grid;gap:16px}
+#vAdmin h2{margin:0;font-size:26px}
+.agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.addrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.list{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.list li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px;align-items:center}
+.list .cnt{font-size:12px;color:var(--mute)}
+.empty{color:var(--mute);font-size:14px;padding:6px 2px}
+</style>
+<section id="vAdmin" hidden>
+  <div><h2>Admin panel</h2><p class="hint">Changes save automatically and every user sees them at once.</p></div>
+  <div id="adStatus" class="note" hidden></div>
+  <div class="agrid">
+    <fieldset data-list="mosques"><legend class="tf">މިސްކިތް</legend>
+      <div class="addrow"><input class="rtl" placeholder="ނަން ލިޔުއްވާ" aria-label="New mosque"><button class="pri" type="button" data-add>Add</button></div>
+      <ul class="list"></ul></fieldset>
+    <fieldset data-list="imams"><legend class="tf">އިމާމު</legend>
+      <div class="addrow"><input class="rtl" placeholder="ނަން ލިޔުއްވާ" aria-label="New imam"><button class="pri" type="button" data-add>Add</button></div>
+      <ul class="list"></ul></fieldset>
+    <fieldset data-list="subs"><legend class="tf">ބަދަލު އިމާމު</legend>
+      <div class="addrow"><input class="rtl" placeholder="ނަން ލިޔުއްވާ" aria-label="New substitute imam"><button class="pri" type="button" data-add>Add</button></div>
+      <ul class="list"></ul></fieldset>
+  </div>
+  <div id="seedBox" class="note" hidden>The lists are empty. <button id="seed" type="button">Add the sample names from the template</button></div>
+  <fieldset><legend>Admins</legend>
+    <label>Admin emails (one per line). Only these accounts can open the admin panel and change the lists.<textarea id="admins" style="direction:ltr;min-height:80px"></textarea></label>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><button id="admSave" class="pri" type="button">Save admins</button><span id="admMsg" class="hint"></span></div>
+    <p class="hint">To add a user or admin account: Firebase console → Authentication → Users → Add user.</p>
+  </fieldset>
+  <fieldset><legend>Poster defaults (users start from these)</legend>
+    <label>Title<input id="sTitle" class="rtl"></label>
+    <div class="agrid" style="gap:8px">
+      <label>Column 1 heading<input id="sH1" class="rtl"></label>
+      <label>Column 2 heading<input id="sH2" class="rtl"></label>
+      <label>Column 3 heading<input id="sH3" class="rtl"></label>
+    </div>
+    <label>Footer message<textarea id="sFoot" class="rtl"></textarea></label>
+    <label>Facebook page link<input id="sFb" type="url" style="direction:ltr" placeholder="https://www.facebook.com/…"></label>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><button id="sSave" class="pri" type="button">Save defaults</button><span id="sMsg" class="hint"></span></div>
+  </fieldset>
+</section>
+
+<style>
+#vUser{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:20px;padding:20px;max-width:1500px;margin:0 auto}
+@media(max-width:900px){#vUser{grid-template-columns:minmax(0,1fr)}.pv{order:-1}}
+#vUser[hidden]{display:none}
+.form{display:grid;gap:14px;align-content:start}
+.mrow{display:grid;gap:6px;padding:10px;border-radius:10px;background:var(--acc2);position:relative}
+.mrow .x{position:absolute;top:6px;right:6px;min-height:32px;width:32px;padding:0;font-size:18px}
+.mrow b{font-size:12px;color:var(--mute)}
+.pv{position:sticky;top:78px;align-self:start}
+.frame{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;gap:10px}
+#fit{width:100%;overflow:hidden;border-radius:6px}
+#stage{width:780px;height:652px;transform-origin:0 0}
+</style>
+<section id="vUser" hidden>
+ <section class="form">
+  <div id="usStatus" class="note" hidden></div>
+  <fieldset>
+    <legend>Date</legend>
+    <label>Friday date (fills both boxes)<input type="date" id="dpick"></label>
+    <label>Gregorian box<input id="greg" class="rtl"></label>
+    <label>Hijri box<input id="hijri" class="rtl"></label>
+    <p class="hint">Hijri is calculated (Umm al-Qura); adjust if the local moon sighting differs.</p>
+  </fieldset>
+  <fieldset>
+    <legend>Mosques and imams</legend>
+    <div id="rows" style="display:grid;gap:10px"></div>
+    <button id="add" type="button">+ Add mosque row</button>
+    <p class="hint">Names come from the admin's lists.</p>
+  </fieldset>
+  <fieldset>
+    <legend>Text</legend>
+    <label>Title<input id="title" class="rtl"></label>
+    <label>Footer message<textarea id="foot" class="rtl"></textarea></label>
+    <button id="reset" type="button">Reset text to admin defaults</button>
+  </fieldset>
+  <fieldset>
+    <legend>Look</legend>
+    <label class="btn">Change logo…<input type="file" id="logo" accept="image/*" hidden></label>
+
+  </fieldset>
+ </section>
+ <section class="pv"><div class="frame">
+  <div id="fit"><div id="stage">
+<style>
+#poster{position:relative;width:780px;height:652px;background:#96be5b 0 0/780px 652px no-repeat;overflow:hidden;color:#2b2b2b}
+#poster .abs{position:absolute}
+#ptitle{font-family:"MV A Waheed","A_Waheed","A Waheed","Faru","Faruma","Noto Sans Thaana",sans-serif!important;font-weight:700;left:60px;right:60px;top:86px;height:50px;display:flex;align-items:center;justify-content:center;direction:rtl;font-size:24px;color:#333;white-space:nowrap}
+#emb{left:70px;top:152px;width:72px;height:72px;object-fit:contain;background:#96be5b}
+.dbox{font-weight:700;left:572px;width:162px;height:36px;display:flex;align-items:center;justify-content:center;direction:rtl;font-size:16px;color:#222;white-space:nowrap;padding:0 8px}
+#clogo{left:145px;top:161px;width:57px;height:57px}
+#pg{top:160px}#ph{top:208px;font-family:"Amiri",serif;font-size:18px}
+#tbl{left:22px;top:261px;width:730px;height:196px;border-collapse:collapse;direction:rtl;table-layout:fixed}
+#tbl th,#tbl td{border:1.5px solid transparent;text-align:center;padding:2px 8px;overflow:hidden;white-space:nowrap}
+#tbl th{color:#222;font-size:19px;height:46px}
+#tbl td{color:#333}
+#tbl.own th,#tbl.own td{border-color:#fff}
+#tbl.own th{background:#70ad47}
+#tbl.own tr:nth-child(odd) td{background:#c6e0b4}
+#tbl.own tr:nth-child(even) td{background:#e2efda}
+#tbl td:first-child{font-weight:700}
+#th1{width:191px}#th2{width:290px}#th3{width:249px}
+#pfoot{font-weight:700;left:36px;top:500px;width:712px;height:98px;direction:rtl;text-align:justify;padding:8px 14px;font-size:15px;line-height:1.75;color:#2b2b2b;overflow:hidden;white-space:pre-wrap}
+</style>
+<div id="poster">
+  <div id="ptitle" class="abs tf"></div>
+  <img id="emb" class="abs" alt="" hidden>
+  <img id="clogo" class="abs" alt="">
+  <div id="pg" class="abs dbox tf"></div>
+  <div id="ph" class="abs dbox"></div>
+  <table id="tbl" class="abs tf"><thead><tr><th id="th1"></th><th id="th2"></th><th id="th3"></th></tr></thead><tbody id="tb"></tbody></table>
+  <div id="pfoot" class="abs tf"></div>
+</div>
+  </div></div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px">
+   <button id="exp" class="pri big" type="button">⬇ Export PNG</button>
+   <a id="fbBtn" class="btn big" target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=100064637201855" style="background:#1877f2;border-color:#1877f2;color:#fff;text-decoration:none">Post to Facebook page</a>
+  </div>
+ </div></section>
+</section>
+
+<div id="dlg" hidden style="position:fixed;inset:0;background:rgba(0,0,0,.6);display:grid;place-items:center;padding:16px;z-index:9">
+  <div style="background:var(--panel);border-radius:14px;padding:16px;max-width:900px;width:100%;display:grid;gap:10px">
+    <b id="dmsg">Right-click (or long-press) the image and choose “Save image”.</b>
+    <img id="dimg" style="width:100%;border-radius:6px" alt="Exported poster">
+    <button id="dclose" type="button">Close</button>
+  </div>
+</div>
+
+<script>const BG="assets/bg.jpg",CLOGO="assets/logo.png",CLOGO2="assets/logo-green.png";</script>
+<script src="https://www.gstatic.com/firebasejs/12.19.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.19.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const LS={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const DEF_FOOT="الله ގެ މަގުގައި ހޭދަކުރާ މުދަލުގައި الله ބަރަކާތް ލައްވާނެއެވެ. ރަސޫލާ ސައްލަﷲ ޢަލައިހި ވަސައްލަމް ޙަދީޘްކުރެއްވިއެވެ. (مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ) މާނައީ: \"ޞަދަޤާތްދިނުމުގެ ސަބަބުން މުދަލަކުން އެއްޗެއް ނުމަދުވާނެއެވެ.\"";
+const DEF={title:"ގދ. ފިޔޯރީގައި ހުކުރު ނަމާދު ކުރުވުން ހަމަޖެހިފައިވާގޮތް",h1:"މިސްކިތް",h2:"އިމާމު",h3:"ބަދަލު އިމާމު",foot:"",fb:"https://www.facebook.com/profile.php?id=100064637201855"};
+const DVM=["ޖަނަވަރީ","ފެބްރުއަރީ","މާރިޗު","އޭޕްރީލް","މެއި","ޖޫން","ޖުލައި","އޯގަސްޓު","ސެޕްޓެމްބަރު","އޮކްޓޫބަރު","ނޮވެމްބަރު","ޑިސެމްބަރު"];
+const HM=["مُحَرَّم","صَفَر","رَبِيعُ الأَوَّل","رَبِيعُ الآخِر","جُمَادَى الأُولَى","جُمَادَى الآخِرَة","رَجَب","شَعْبَان","رَمَضَان","شَوَّال","ذُو القَعْدَة","ذُو الحِجَّة"];
+const ar=n=>String(n).replace(/\d/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);
+const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+function nextFri(){const d=new Date();d.setDate(d.getDate()+((5-d.getDay()+7)%7));return ymd(d)}
+function datesFor(v){
+ const [y,m,d]=v.split("-").map(Number);const dt=new Date(y,m-1,d,12);
+ let hij="";
+ try{const p=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura-nu-latn",{day:"numeric",month:"numeric",year:"numeric"}).formatToParts(dt);
+  const g=t=>parseInt(p.find(x=>x.type===t).value);hij=`${ar(String(g("day")).padStart(2,"0"))} ${HM[g("month")-1]} ${ar(g("year"))}`}catch(e){}
+ return {greg:`${String(d).padStart(2,"0")} ${DVM[m-1]} ${y}`,hij};
+}
+
+/* ---------- shared state ---------- */
+const lists={mosques:[],imams:[],subs:[]};
+let settings={...DEF};
+let db=null,user=null,isAdmin=false,role=null;
+try{role=sessionStorage.getItem("hk-role")}catch(e){}
+$("poster").style.backgroundImage=`url(${BG})`;for(const id of["lgLogo","hdLogo"])$(id).src=CLOGO;$("clogo").src=CLOGO2;
+$("vLogin").style.backgroundImage=`url(${BG})`;
+
+/* ---------- views ---------- */
+function show(v){
+ role=v;try{v?sessionStorage.setItem("hk-role",v):sessionStorage.removeItem("hk-role")}catch(e){}
+ $("vLogin").hidden=!!v;$("vAdmin").hidden=v!=="admin";$("vUser").hidden=v!=="user";
+ $("navA").hidden=!v||!isAdmin;$("navU").hidden=!v||!isAdmin;$("out").hidden=!v;
+ $("navA").classList.toggle("on",v==="admin");$("navU").classList.toggle("on",v==="user");
+ if(v==="user"){drawRows();render();scale()}
+ window.scrollTo(0,0);
+}
+$("navA").onclick=()=>show("admin");$("navU").onclick=()=>show("user");
+$("out").onclick=()=>{firebase.auth().signOut()};
+
+/* ---------- connect (Firebase) ---------- */
+let unsubs=[];
+const lgSay=(m)=>{$("lgMsg").textContent=m;$("lgMsg").hidden=!m};
+if(!window.FIREBASE_CONFIG||!FIREBASE_CONFIG.apiKey||/PASTE/.test(FIREBASE_CONFIG.apiKey)){
+ lgSay("Setup needed: add your Firebase settings to firebase-config.js (see README).");$("lgBtn").disabled=true;$("who").textContent="Not set up";
+}else{
+ firebase.initializeApp(FIREBASE_CONFIG);
+ db=firebase.firestore();
+ const auth=firebase.auth();
+ $("lgForm").addEventListener("submit",async e=>{e.preventDefault();lgSay("");$("lgBtn").disabled=true;$("lgBtn").textContent="Logging in…";
+  try{await auth.signInWithEmailAndPassword($("lgEmail").value.trim(),$("lgPass").value)}
+  catch(x){lgSay(/invalid|wrong|not-found|credential/.test(x.code||"")?"Wrong email or password.":"Couldn't log in: "+(x.message||x.code))}
+  $("lgBtn").disabled=false;$("lgBtn").textContent="Log in"});
+ $("lgForgot").onclick=async()=>{const em=$("lgEmail").value.trim();if(!em){lgSay("Type your email above first.");return}
+  try{await auth.sendPasswordResetEmail(em);lgSay("A password reset link has been sent to "+em+".")}catch(x){lgSay("Couldn't send the reset email.")}};
+ auth.onAuthStateChanged(async u=>{
+  unsubs.forEach(f=>f());unsubs=[];
+  if(!u){isAdmin=false;$("who").textContent="Not logged in";show(null);return}
+  const em=(u.email||"").toLowerCase();
+  try{const a=await db.doc("config/admins").get();isAdmin=a.exists&&(a.data().emails||[]).map(x=>String(x).toLowerCase()).includes(em);
+   if(isAdmin)$("admins").value=(a.data().emails||[]).join("\n")}catch(x){isAdmin=false}
+  $("who").textContent=em+(isAdmin?" · admin":" · user");
+  subscribe();
+  show(role==="user"||!isAdmin?"user":"admin");
+ });
+}
+$("admSave").onclick=async()=>{const list=[...new Set($("admins").value.split(/[\s,;]+/).map(x=>x.trim().toLowerCase()).filter(Boolean))];
+ if(!list.length){$("admMsg").textContent="Keep at least one admin.";return}
+ try{await db.doc("config/admins").set({emails:list});$("admMsg").textContent="Saved."}catch(x){$("admMsg").textContent="Couldn't save ("+(x.code||"error")+")."}
+ setTimeout(()=>$("admMsg").textContent="",3000)};
+const SAMPLE={mosques:["މަސްޖިދުލް ތަޤްވާ","މަސްޖިދުލް އިޙްސާން","މަސްޖިދުލް ޙަސަން"],imams:["ޚަތީބު، ވާހިދު އަލީ","އިމާމް، ޙަސަން ޙަލީމް","ޚަތީބު، އަލީ އަފީފް"],subs:["އިމާމް، އިބްރާހީމް ފައިސަލް","ވ.އިމާމް، އަޙްމަދު މަޖީދު","ވ.އިމާމް، ނަސީމް މުޙައްމަދު"]};
+$("seed").onclick=async()=>{$("seed").disabled=true;let t=Date.now();
+ try{for(const k in SAMPLE)for(const n of SAMPLE[k])await db.collection(k).add({name:n,t:t++});
+  await db.doc("settings/poster").set({title:DEF.title,h1:DEF.h1,h2:DEF.h2,h3:DEF.h3,foot:DEF_FOOT,fb:DEF.fb})}
+ catch(x){stamp($("adStatus"),"Couldn't add samples ("+(x.code||"error")+").")}$("seed").disabled=false};
+function seedCheck(){$("seedBox").hidden=!(isAdmin&&!lists.mosques.length&&!lists.imams.length&&!lists.subs.length)}
+
+function stamp(el,msg){el.textContent=msg;el.hidden=!msg}
+function subscribe(){
+ let pending=4;const t=setTimeout(()=>{if(pending){stamp($("adStatus"),"Still loading the lists… they may be out of date.");stamp($("usStatus"),"Still loading the admin's lists…")}},10000);
+ const done=s=>{if(!s.metadata.fromCache&&pending){pending--;if(!pending){clearTimeout(t);stamp($("adStatus"),"");stamp($("usStatus"),"")}}};
+ const fail=e=>{clearTimeout(t);stamp($("adStatus"),"Couldn't load the lists ("+e.code+").");stamp($("usStatus"),"Couldn't load the admin's lists.")};
+ for(const k of Object.keys(lists)){
+  unsubs.push(db.collection(k).orderBy("t").onSnapshot(s=>{lists[k]=s.docs.map(d=>({id:d.id,name:String(d.data().name??"")}));drawList(k);refreshSelects();seedCheck();done(s)},fail));
+ }
+ unsubs.push(db.doc("settings/poster").onSnapshot(s=>{settings={...DEF,...(s.exists?s.data():{})};{const u=String(settings.fb||DEF.fb);if(/^https:\/\//.test(u))$("fbBtn").href=u}fillSettings();if(role==="user"){fillUser();render()}done(s)},fail));
+}
+
+/* ---------- admin ---------- */
+const armed=new Set();
+function drawList(k){
+ const ul=document.querySelector(`[data-list=${k}] .list`);
+ const items=lists[k];
+ if(!items.length){ul.innerHTML=`<li class="empty">Nothing added yet.</li>`;return}
+ const seen=new Set();
+ for(const it of items){
+  seen.add(it.id);
+  let li=ul.querySelector(`li[data-id="${CSS.escape(it.id)}"]`);
+  if(!li){li=document.createElement("li");li.dataset.id=it.id;
+   li.innerHTML=`<button class="del" type="button" aria-label="Delete">Delete</button><input class="rtl" aria-label="Name">`;}
+  ul.appendChild(li);
+  const inp=li.querySelector("input");if(document.activeElement!==inp)inp.value=it.name;
+ }
+ ul.querySelectorAll("li").forEach(li=>{if(!li.dataset.id||!seen.has(li.dataset.id))li.remove()});
+}
+document.querySelectorAll("[data-list]").forEach(fs=>{
+ const k=fs.dataset.list,inp=fs.querySelector(".addrow input"),ul=fs.querySelector(".list");
+ const add=async()=>{const v=inp.value.trim();if(!v||!db)return;inp.value="";
+  try{await db.collection(k).add({name:v,t:Date.now()})}catch(e){stamp($("adStatus"),e.code==="permission-denied"?"You don't have permission to change the lists.":"Couldn't add: "+(e.message||e.code));inp.value=v}
+  inp.focus()};
+ fs.querySelector("[data-add]").onclick=add;
+ inp.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();add()}});
+ ul.addEventListener("change",async e=>{const li=e.target.closest("li");if(!li||e.target.tagName!=="INPUT")return;
+  const v=e.target.value.trim();if(!v)return;try{await db.doc(`${k}/${li.dataset.id}`).update({name:v})}catch(x){stamp($("adStatus"),"Couldn't save that change.")}});
+ ul.addEventListener("click",async e=>{const b=e.target.closest(".del");if(!b)return;const id=b.closest("li").dataset.id;
+  if(!armed.has(id)){armed.add(id);b.classList.add("arm");b.textContent="Sure?";setTimeout(()=>{armed.delete(id);b.classList.remove("arm");b.textContent="Delete"},3000);return}
+  armed.delete(id);try{await db.doc(`${k}/${id}`).delete()}catch(x){stamp($("adStatus"),"Couldn't delete.")}});
+});
+function fillSettings(){
+ const m={sTitle:"title",sH1:"h1",sH2:"h2",sH3:"h3",sFoot:"foot",sFb:"fb"};
+ for(const [id,k] of Object.entries(m))if(document.activeElement!==$(id))$(id).value=settings[k]||"";
+}
+$("sSave").onclick=async()=>{
+ const body={title:$("sTitle").value,h1:$("sH1").value,h2:$("sH2").value,h3:$("sH3").value,foot:$("sFoot").value,fb:$("sFb").value.trim()};
+ $("sSave").disabled=true;
+ try{await db.doc("settings/poster").set(body);$("sMsg").textContent="Saved."}catch(e){$("sMsg").textContent="Couldn't save."}
+ $("sSave").disabled=false;setTimeout(()=>$("sMsg").textContent="",3000);
+};
+
+/* ---------- user ---------- */
+let st=LS.get("hk-user")||{};
+if(!st.date){st.date=nextFri();const r=datesFor(st.date);st.greg=r.greg;st.hijri=r.hij}
+if(!Array.isArray(st.rows))st.rows=null;
+const saveSt=()=>LS.set("hk-user",{...st});
+const eff=k=>st[k]??settings[k]??"";
+function fillUser(){
+ $("dpick").value=st.date||"";$("greg").value=st.greg||"";$("hijri").value=st.hijri||"";
+ for(const k of["title","foot"])if(document.activeElement!==$(k))$(k).value=eff(k);
+}
+function opts(k,val){
+ const names=lists[k].map(x=>x.name);
+ const all=val&&!names.includes(val)?[val,...names]:names;
+ return `<option value="">— select —</option>`+all.map(n=>`<option${n===val?" selected":""}>${esc(n)}</option>`).join("");
+}
+const KEYS=["mosques","imams","subs"];
+function ensureRows(){if(!st.rows){if(!lists.mosques.length)return false;st.rows=lists.mosques.slice(0,6).map(m=>[m.name,"",""]);saveSt()}return true}
+function drawRows(){
+ ensureRows();const rows=st.rows||[];
+ $("rows").innerHTML=rows.map((r,i)=>`<div class="mrow"><b>Row ${i+1}</b>
+  <button class="x" type="button" data-del="${i}" aria-label="Remove row ${i+1}">×</button>
+  ${KEYS.map((k,c)=>`<select class="rtl" data-r="${i}" data-c="${c}" aria-label="${["Mosque","Imam","Substitute imam"][c]} row ${i+1}">${opts(k,r[c])}</select>`).join("")}</div>`).join("")||`<p class="hint">No rows yet.</p>`;
+}
+function refreshSelects(){
+ if(role!=="user")return;
+ if(!st.rows&&ensureRows()){drawRows();render();return}
+ document.querySelectorAll("#rows select").forEach(s=>{if(s===document.activeElement)return;const r=+s.dataset.r,c=+s.dataset.c;s.innerHTML=opts(KEYS[c],st.rows[r][c])});
+}
+$("rows").addEventListener("change",e=>{const s=e.target;if(s.dataset.r===undefined)return;st.rows[+s.dataset.r][+s.dataset.c]=s.value;saveSt();render()});
+$("rows").addEventListener("click",e=>{const b=e.target.closest("[data-del]");if(!b)return;st.rows.splice(+b.dataset.del,1);saveSt();drawRows();render()});
+$("add").onclick=()=>{if(!st.rows)st.rows=[];st.rows.push(["","",""]);saveSt();drawRows();render();const s=$("rows").querySelectorAll("select");s[s.length-3]?.focus()};
+$("vUser").addEventListener("input",e=>{const t=e.target;
+ if(t.id==="dpick"){if(t.value){st.date=t.value;const r=datesFor(t.value);st.greg=r.greg;$("greg").value=r.greg;if(r.hij){st.hijri=r.hij;$("hijri").value=r.hij}}}
+ else if(["greg","hijri","title","foot"].includes(t.id))st[t.id]=t.value;else return;
+ saveSt();render()});
+$("reset").onclick=()=>{delete st.title;delete st.foot;saveSt();fillUser();render()};
+
+function fitText(el,max,min){let s=max;el.style.fontSize=s+"px";while(s>min&&(el.scrollWidth>el.clientWidth+1||el.scrollHeight>el.clientHeight+1)){s-=.5;el.style.fontSize=s+"px"}}
+function render(){
+ $("ptitle").textContent=eff("title");$("pg").textContent=st.greg||"";$("ph").textContent=st.hijri||"";
+ $("th1").textContent=settings.h1;$("th2").textContent=settings.h2;$("th3").textContent=settings.h3;
+ const rows=st.rows||[],n=Math.max(rows.length,1),fs=n<=3?17:Math.max(11,17-(n-3)*1.6);
+ $("tbl").classList.toggle("own",rows.length!==3);
+ const tb=$("tb");tb.textContent="";
+ for(const r of rows){const tr=document.createElement("tr");for(const c of r){const td=document.createElement("td");td.textContent=c;td.style.fontSize=fs+"px";tr.appendChild(td)}tb.appendChild(tr)}
+ $("pfoot").textContent=eff("foot");
+ fitText($("ptitle"),24,12);fitText($("pfoot"),15,9);fitText($("pg"),16,10);fitText($("ph"),18,10);
+}
+function scale(){const w=$("fit").clientWidth;if(!w)return;const k=Math.min(1.4,w/780);$("stage").style.transform=`scale(${k})`;$("fit").style.height=652*k+"px"}
+const ro=new ResizeObserver(scale);ro.observe($("fit"));
+fillUser();
+
+/* logo + font */
+if(st.logo){$("emb").src=st.logo;$("emb").hidden=false}
+$("logo").onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{st.logo=r.result;$("emb").src=r.result;$("emb").hidden=false;saveSt()};r.readAsDataURL(f)};
+/* Thaana phonetic keyboard */
+const PH={q:"ް",w:"އ",e:"ެ",r:"ރ",t:"ތ",y:"ޔ",u:"ު",i:"ި",o:"ޮ",p:"ޕ",a:"ަ",s:"ސ",d:"ދ",f:"ފ",g:"ގ",h:"ހ",j:"ޖ",k:"ކ",l:"ލ",z:"ޒ",x:"×",c:"ޗ",v:"ވ",b:"ބ",n:"ނ",m:"މ",
+ Q:"ޤ",W:"ޢ",E:"ޭ",R:"ޜ",T:"ޓ",Y:"ޠ",U:"ޫ",I:"ީ",O:"ޯ",P:"÷",A:"ާ",S:"ށ",D:"ޑ",F:"ﷲ",G:"ޣ",H:"ޙ",J:"ޛ",K:"ޚ",L:"ޅ",Z:"ޡ",X:"ޘ",C:"ޝ",V:"ޥ",B:"ޞ",N:"ޏ",M:"ޟ",",":"،",";":"؛","?":"؟"};
+document.addEventListener("keydown",e=>{const t=e.target;
+ if(!$("phon").checked||e.ctrlKey||e.metaKey||e.altKey||!t.classList?.contains("rtl")||!("setRangeText" in t)||t.tagName==="SELECT")return;
+ const ch=PH[e.key];if(!ch)return;e.preventDefault();t.setRangeText(ch,t.selectionStart,t.selectionEnd,"end");t.dispatchEvent(new Event("input",{bubbles:true}))});
+
+/* export */
+async function makePng(){await document.fonts.ready;
+ const cv=await html2canvas($("poster"),{scale:3,backgroundColor:null,onclone:d=>{d.getElementById("stage").style.transform="none"}});
+ return {cv,blob:await new Promise(r=>cv.toBlob(r,"image/png"))}}
+async function savePng(blob){try{const u=URL.createObjectURL(blob);const a=document.createElement("a");a.href=u;a.download="hukuru-"+(st.date||"poster")+".png";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);return true}catch(e){return false}}
+$("exp").onclick=async()=>{
+ const b=$("exp");b.disabled=true;b.textContent="Exporting…";
+ try{const {cv,blob}=await makePng();
+  if(!await savePng(blob)){$("dmsg").textContent="Right-click (or long-press) the image and choose “Save image”.";$("dimg").src=cv.toDataURL("image/png");$("dlg").hidden=false}
+ }catch(e){$("dmsg").textContent="Export failed: "+e.message;$("dlg").hidden=false}
+ b.disabled=false;b.textContent="⬇ Export PNG"};
+$("fbBtn").addEventListener("click",async e=>{
+ const url=String(settings.fb||DEF.fb);
+ if(/^https:\/\//.test(url))$("fbBtn").href=url;else{e.preventDefault();return}
+ const b=$("fbBtn");b.textContent="Saving poster…";
+ try{const {cv,blob}=await makePng();
+  if(!await savePng(blob)){$("dmsg").textContent="Save this image (right-click or long-press → Save image), then add it to a new post on your Facebook page.";$("dimg").src=cv.toDataURL("image/png");$("dlg").hidden=false}}
+ catch(x){$("dmsg").textContent="Couldn't make the image: "+x.message;$("dlg").hidden=false}
+ b.textContent="Post to Facebook page"});
+$("dclose").onclick=()=>{$("dlg").hidden=true};
+$("dlg").addEventListener("click",e=>{if(e.target.id==="dlg")$("dlg").hidden=true});
+document.fonts.ready.then(()=>{if(role==="user")render()});
+}
+</script>
+</body>
+</html>
