@@ -137,6 +137,7 @@ textarea{min-height:110px;resize:vertical}
 <section id="vUser" hidden>
  <section class="form">
   <div id="usStatus" class="note" hidden></div>
+  <div id="usEmpty" class="note" hidden style="background:#fff4d6;color:#5a4300"><span id="usEmptyTxt"></span> <button id="usEmptyGo" type="button" style="margin-top:8px">Open admin panel</button></div>
   <fieldset>
     <legend>Date</legend>
     <label>Friday date (fills both boxes)<input type="date" id="dpick"></label>
@@ -252,7 +253,7 @@ function show(v){
  if(v==="user"){drawRows();render();scale()}
  window.scrollTo(0,0);
 }
-$("navA").onclick=()=>show("admin");$("navU").onclick=()=>show("user");
+$("navA").onclick=()=>show("admin");$("usEmptyGo").onclick=()=>show("admin");$("navU").onclick=()=>show("user");
 $("out").onclick=()=>{firebase.auth().signOut()};
 
 /* ---------- connect (Firebase) ---------- */
@@ -290,7 +291,10 @@ $("seed").onclick=async()=>{$("seed").disabled=true;let t=Date.now();
  try{for(const k in SAMPLE)for(const n of SAMPLE[k])await db.collection(k).add({name:n,t:t++});
   await db.doc("settings/poster").set({title:DEF.title,h1:DEF.h1,h2:DEF.h2,h3:DEF.h3,foot:DEF_FOOT,fb:DEF.fb})}
  catch(x){stamp($("adStatus"),"Couldn't add samples ("+(x.code||"error")+").")}$("seed").disabled=false};
-function seedCheck(){$("seedBox").hidden=!(isAdmin&&!lists.mosques.length&&!lists.imams.length&&!lists.subs.length)}
+function seedCheck(){const empty=!lists.mosques.length&&!lists.imams.length&&!lists.subs.length;
+ $("seedBox").hidden=!(isAdmin&&empty);
+ const n=$("usEmpty");n.hidden=!empty;$("usEmptyGo").hidden=!isAdmin;
+ $("usEmptyTxt").textContent=isAdmin?"There are no mosques or imams in the lists yet. Add them in the admin panel (or add the sample names there with one click).":"There are no mosques or imams in the lists yet. Ask the admin to add them."}
 
 function stamp(el,msg){el.textContent=msg;el.hidden=!msg}
 function subscribe(){
